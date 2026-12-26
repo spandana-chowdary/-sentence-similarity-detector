@@ -13,12 +13,3 @@ Formula: (A · B) / (||A|| × ||B||)
 pip install -r requirements.txt
 python app.py
 ```
-
-The first AI comparison downloads the model, so it needs internet and takes longer.
-
-## Dataset
-
-Quora Question Pairs (Kaggle): https://www.kaggle.com/c/quora-question-pairs/data
-
-Used to evaluate both similarity methods, not to train a model.
-Download `train.csv`, place it in this folder and run `python evaluate.py`.
